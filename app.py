@@ -12,7 +12,7 @@ CLASSES = ["NORMAL", "PNEUMONIA"]
 @st.cache_resource
 def load_model():
     """Load the trained TensorFlow model"""
-    model_path = "model/final_models.h5"
+    model_path = "models/final_model.h5"
     if not os.path.exists(model_path):
         st.error(f"Model file not found at {model_path}")
         return None
